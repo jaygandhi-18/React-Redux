@@ -1,0 +1,23 @@
+.displayCounter-comps{
+  display: flex;
+  justify-content: center;
+}
+
+.container-comps{
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.add-controls{
+  margin-top: 10px;
+}
+
+.input-text-controls{
+  max-width: 110px;
+}
+
+.pvt-msg-com{
+  color: rgb(255, 0, 0);
+  font-weight: 700;  
+}

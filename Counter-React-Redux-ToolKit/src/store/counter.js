@@ -1,0 +1,26 @@
+import { createSlice } from "@reduxjs/toolkit";
+
+const counterSlice = createSlice({
+  name: "counter",
+  initialState: { counterVal: 0 },
+  reducers: {
+    increment: (state, action) => {
+      state.counterVal++;
+    },
+    decrement: (state, action) => {
+      state.counterVal--;
+    },
+    clear: (state, action) => {
+      state.counterVal = 0;
+    },
+    add: (state, action) => {
+      state.counterVal += Number(action.payload.num);
+    },
+    subtract: (state, action) => {
+      state.counterVal -= Number(action.payload.num);
+    },
+  },
+});
+
+export const counterAction = counterSlice.actions;
+export default counterSlice;
